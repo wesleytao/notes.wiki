@@ -20,7 +20,7 @@ Volume now matches actual programming across all training days.
 
 | Muscle Group | Sets/Week | Sources | Priority |
 |-------------|:---------:|---------|:--------:|
-| Back (lats + mid-back) | 21–24 | Day 1: 6 (CSR + incline row) / Day 5: 12 (pull-up, pulldown, machine row, straight-arm pulldown, face pull) + Day 1 face pulls | 🔴 #1 |
+| Back (lats + mid-back) | 21–24 | Day 1: 6 (CSR + incline row) / Day 5: 12 (pull-up, **single-arm DB row**, machine row, straight-arm pulldown, face pull) + Day 1 face pulls | 🔴 #1 |
 | Lateral Delts | 13–16 | Day 1: 3 / Day 4: 7 / Day 5: 3 / (+optional Day 7 pump) | 🔴 #1 |
 | Rear Delts | 10–14 | Day 1: 3 (face pull) / Day 4: 3 (+2 warm-up) / Day 5: 6 (face pull + fly) | 🟠 High |
 | Chest (upper bias) | 8–10 | Day 1: 8 (incline BB, incline DB, pec deck) | 🟡 Moderate |
@@ -32,3 +32,5 @@ Volume now matches actual programming across all training days.
 | Calves | 3 | Day 2: 3 (standing calf raise) | 🟢 Maintenance |
 
 **Chest trade-off rationale:** Reduced from 9–12 → 8–10 sets/week by cutting incline DB press from 3→2 sets. Your bench is already strong (185×13). In MP, the marginal return from set #10 of chest is lower than set #14 of lateral delts. The volume went where judges look.
+
+**Day 5 exercise swap:** Replaced single-arm lat pulldown (cable) with single-arm DB row (neutral grip, elbow tucked). Rationale: the weekly program had zero close-grip horizontal pulls — all rowing was wide-elbow/pronated for mid-back. This swap fills that pattern gap on Day 5 (where execution quality is highest, no heavy pressing beforehand), adds unilateral work to catch imbalances, and preserves Day 1's full mid-back emphasis. Weekly back volume unchanged at 21–24 sets. Lat width still covered by pull-ups + straight-arm pulldowns on Day 5.
