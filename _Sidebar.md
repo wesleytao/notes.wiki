@@ -4,6 +4,7 @@
 
 **Overview**
 - [[Home]]
+- [[Client Profile]]
 - [[Weekly Split]]
 
 **Training Days**
@@ -28,6 +29,7 @@
 
 **Tracking**
 - [[Monitoring]]
+- [[Weekly Log]]
 - [[Week 28 Checklist]]
 
 **Recovery**
